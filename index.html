@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GitHub Actions</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 40px;
+            color: #333;
+        }
+
+        h1 {
+            color: #24292e;
+            border-bottom: 3px solid #0366d6;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #0366d6;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        ul {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        pre {
+            background-color: #1e1e1e;
+            color: #ffffff;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>GitHub Actions</h1>
+
+    <p><strong>GitHub Actions</strong> is a CI/CD automation tool built into GitHub. 
+    It allows you to automate your build, test, and deployment pipeline directly from your repository.</p>
+
+    <h2>What You Can Do with GitHub Actions</h2>
+    <ul>
+        <li>Build your project automatically</li>
+        <li>Run tests on every push or pull request</li>
+        <li>Deploy applications to servers or cloud platforms</li>
+        <li>Automate code linting and formatting</li>
+        <li>Schedule automated tasks</li>
+    </ul>
+
+    <h2>Workflow File Location</h2>
+    <p>Workflow files are stored inside:</p>
+    <pre><code>.github/workflows/</code></pre>
+
+    <h2>Basic Workflow Example (Node.js)</h2>
+    <pre><code>
+        name: CI Pipeline
+        on:
+         push:
+           branches: [ main ]
+        jobs:
+         build:
+              runs-on: ubuntu-latest
+              steps:
+                  - name: Checkout code
+                  uses: actions/checkout@v4..........
+    </code></pre>
+
+</body>
+</html>
